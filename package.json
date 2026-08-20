@@ -1,0 +1,11 @@
+{
+  "name": "bragdoc",
+  "version": "1.0.0",
+  "description": "Maintains a running list of accomplishments for reviews and updates.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "MIT"
+}
